@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="12g/12g.csproj" />
+  <Project Path="Biblioteka/Biblioteka.csproj" />
+</Solution>
